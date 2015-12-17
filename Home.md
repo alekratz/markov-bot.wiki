@@ -2,6 +2,6 @@
 
 This is the official documentation page for the markov-bot project. Here are some of the more useful pages:
 
-[[Getting started]]
-[[Configuration reference]]
-[[Configuration examples]]
+* [[Getting started]]
+* [[Configuration reference]]
+* [[Configuration examples]]
