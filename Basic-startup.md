@@ -19,4 +19,4 @@ coldfront.hostname = irc.coldfront.net
 coldfront.nickname = cf_markovbot
 coldfront.channels = #twitchinstalls
 ```
-As you can see, you can set channel-specific options as well. Refer to the [[configuration reference]] page for more detailed information on configuration options.
+As you can see, you can set channel-specific options as well. Refer to the [[configuration reference]] page for more detailed information on configuration options, and [[configuration examples]] for more advanced configuration examples.
